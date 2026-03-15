@@ -1,0 +1,103 @@
+.form {
+    /* max-width: 500px; */
+    /* Обмежимо ширину, щоб відповідати скриншоту */
+    margin:  auto;
+    /* Центрування форми на сторінці */
+    padding: 24px;
+    background-color: #fefefe;
+    /* Майже білий фон */
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    /* М'яка тінь для об'єму */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* Відступ між секціями fieldset та кнопкою */
+}
+
+/* Стилізація секцій fieldset */
+.fieldset {
+    border: 1.5px solid #d1d1d1;
+    /* Тонка рамка */
+    border-radius: 8px;
+    padding: 16px;
+    background-color: #fafafa;
+    /* Дуже світло-сірий фон всередині */
+}
+
+/* Стилізація заголовків секцій (legend) */
+.legend {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: #111;
+    padding: 0 8px;
+    /* Додаємо відступ, щоб текст легенди не торкався рамки */
+    font-size: 16px;
+}
+
+/* Група для лейбла та інпуту (додано для відступів) */
+.inputGroup {
+    margin-bottom: 12px;
+}
+
+/* Стилізація текстових лейблів */
+.label {
+    display: block;
+    /* Забезпечує, що лейбл знаходиться над інпутом */
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* Стилізація текстових інпутів (ім'я та email) */
+.input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+    /* Важливо для правильної ширини при padding */
+}
+
+/* Стилізація опцій радіо-кнопок (delivery type) */
+.option {
+    display: flex;
+    align-items: center;
+    /* Центрування тексту та радіо-кнопки по вертикалі */
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+    /* Відступ між опціями */
+}
+
+/* Спеціальний відступ для інпуту радіо всередині .option */
+.option input[type="radio"] {
+    margin-right: 8px;
+    /* Відступ від кнопки до тексту */
+}
+
+/* Стилізація кнопки (додано для відповідності скриншоту) */
+.button {
+    width: 100%;
+    padding: 14px;
+    background-color: #007bff;
+    /* Синій колір, схожий на Bootstrap/iOS */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s;
+    /* Анімація наведення */
+}
+
+/* Ефект наведення на кнопку */
+.button:hover {
+    background-color: #006adb;
+    /* Трохи темніший синій при наведенні */
+}
